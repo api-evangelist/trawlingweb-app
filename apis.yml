@@ -1,0 +1,32 @@
+aid: trawlingweb-app
+name: FeedScale (TrawlingWeb)
+description: 'FeedScale (TrawlingWeb) is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/trawlingweb-app/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-04'
+modified: '2026-12-04'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://feedscale.trawlingweb.app
+- type: Documentation
+  url: https://feedscale.trawlingweb.app/docs
+x-submission-notes: 'Kin 2026-12-04 value-added test: LIST. Aggregates press + X/Facebook/Instagram/TikTok/YouTube/Reddit/Telegram/forums
+  (45 languages) into one normalised schema; adds AI enrichment (sector categories, sentiment, NER), author
+  resolution and aggregated KPIs. Endpoints /v1/posts, /v1/users, /v1/kpis, /v1/usage at https://api.feedscale.trawlingweb.app;
+  Bearer token; PAYG with 500 free credits; llms.txt + pricing on site. No published OpenAPI (/openapi.json
+  404) -- generate from docs. Describe the scraped source layer honestly.'
+x-submission-probe: root 200, invented path 404, /docs 200, /llms.txt 200, /pricing 200, /openapi.json
+  404 (2026-12-04)
